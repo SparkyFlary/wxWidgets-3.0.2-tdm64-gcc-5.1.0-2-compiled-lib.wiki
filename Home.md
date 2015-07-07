@@ -27,7 +27,7 @@ mingw32-make -f makefile.gcc SHARED=0 UNICODE=1 BUILD=debug CXXFLAGS="-std=gnu++
 
 mingw32-make -f makefile.gcc SHARED=0 UNICODE=1 BUILD=release CXXFLAGS="-std=gnu++11 -m32"
 
-//Note: Following are for building the 64 bits version
+//Note: Following are for building the 64 bit version
 
 mingw32-make -f makefile.gcc CXXFLAGS="-std=gnu++11" CFG=64 CPP="gcc -E -D_M_AMD64" SHARED=1 UNICODE=1 BUILD=debug CXXFLAGS="-std=gnu++11"
 
@@ -38,4 +38,4 @@ mingw32-make -f makefile.gcc CXXFLAGS="-std=gnu++11" CFG=64 CPP="gcc -E -D_M_AMD
 mingw32-make -f makefile.gcc CXXFLAGS="-std=gnu++11" CFG=64 CPP="gcc -E -D_M_AMD64" SHARED=0 UNICODE=1 BUILD=release CXXFLAGS="-std=gnu++11"
 
 My compiled 8 different libraries output should look like this and can be downloaded from:
-
+my google drive
