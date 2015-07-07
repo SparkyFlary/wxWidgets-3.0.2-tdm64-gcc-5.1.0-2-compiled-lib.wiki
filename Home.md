@@ -18,7 +18,7 @@ http://tdm-gcc.tdragon.net/download
 
 5. cd C:\wxWidgets-3.0.2\build\
 
-///Note: -m32 for 32bit build on tdm64 
+Note: -m32 for 32bit build on tdm64 
 
 6. mingw32-make -f makefile.gcc SHARED=1 UNICODE=1 BUILD=debug CXXFLAGS="-std=gnu++11 -m32"
 
@@ -28,7 +28,7 @@ http://tdm-gcc.tdragon.net/download
 
 9. mingw32-make -f makefile.gcc SHARED=0 UNICODE=1 BUILD=release CXXFLAGS="-std=gnu++11 -m32"
 
-//Note: Following are for building the 64 bit version
+Note: Following are for building the 64 bit version
 
 10. mingw32-make -f makefile.gcc CXXFLAGS="-std=gnu++11" CFG=64 CPP="gcc -E -D_M_AMD64" SHARED=1 UNICODE=1 BUILD=debug CXXFLAGS="-std=gnu++11"
 
