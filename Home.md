@@ -9,7 +9,7 @@ To compile faster using 4 CPU cores you can add -j4 to compiler option
 1. download wxwidgets 3.0.2 source code and extract contents to wxWidgets-3.0.2 folder in C drive
 https://www.wxwidgets.org/downloads/
 
-2. download tdm64-gcc-5.1.0-2
+2. download and install tdm64-gcc-5.1.0-2
 http://tdm-gcc.tdragon.net/download
 
 3. set environment variable in System options for Path to C:\TDM-GCC-64\bin
@@ -40,3 +40,4 @@ Note: Following are for building the 64 bit version
 
 My compiled 8 different libraries output should look like this and can be downloaded from:
 my google drive
+You'll still need to get TDM and wxWidgets source code to start making programs.
