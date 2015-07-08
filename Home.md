@@ -39,5 +39,5 @@ Note: Following are for building the 64 bit version
 13. mingw32-make -f makefile.gcc CXXFLAGS="-std=gnu++11" CFG=64 CPP="gcc -E -D_M_AMD64" SHARED=0 UNICODE=1 BUILD=release CXXFLAGS="-std=gnu++11"
 
 My compiled 8 different libraries output should look like this and can be downloaded from:
-my google drive
+https://drive.google.com/file/d/0Bz63x1bPD-u4OWx6VHAwQ0pZMHM/view?usp=sharing
 You'll still need to get TDM and wxWidgets source code to start making programs.
