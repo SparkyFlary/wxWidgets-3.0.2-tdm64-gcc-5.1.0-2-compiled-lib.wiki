@@ -39,5 +39,5 @@ Note: Following are for building the 64 bit version
 13. mingw32-make -f makefile.gcc CXXFLAGS="-std=gnu++11" CFG=64 CPP="gcc -E -D_M_AMD64" SHARED=0 UNICODE=1 BUILD=release CXXFLAGS="-std=gnu++11"
 
 My compiled 8 different libraries output should look like this and can be downloaded from:
-https://drive.google.com/file/d/0Bz63x1bPD-u4OWx6VHAwQ0pZMHM/view?usp=sharing
+https://drive.google.com/open?id=1o7J7pns_lc_luTJGi293_4Px76Q_SFJ1
 You'll still need need the wxWidgets source code and folder to start making programs.
